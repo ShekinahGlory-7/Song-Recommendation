@@ -1,0 +1,90 @@
+{
+  "name": "Song of the day",
+  "type": "FRAME",
+  "width": 1080,
+  "height": 1080,
+  "fills": [
+    {
+      "type": "GRADIENT_LINEAR",
+      "gradientStops": [
+        { "color": { "r": 0.96, "g": 0.96, "b": 0.96, "a": 1 }, "position": 0 },
+        { "color": { "r": 0.91, "g": 0.88, "b": 0.82, "a": 1 }, "position": 1 }
+      ],
+      "gradientTransform": [
+        [1, 0, 0],
+        [0, 1, 0]
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Glow",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "fills": [
+        {
+          "type": "GRADIENT_RADIAL",
+          "gradientStops": [
+            { "color": { "r": 0.93, "g": 0.86, "b": 0.60, "a": 0.3 }, "position": 0 },
+            { "color": { "r": 0.93, "g": 0.86, "b": 0.60, "a": 0 }, "position": 1 }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": { "r": 0.93, "g": 0.86, "b": 0.60, "a": 0.3 },
+          "offset": { "x": 0, "y": 0 },
+          "radius": 60
+        }
+      ]
+    },
+    {
+      "name": "Lyrics",
+      "type": "TEXT",
+      "x": 140,
+      "y": 280,
+      "width": 800,
+      "characters": "Lamb of God, anointed One\nWho was and is and is to come\nSeated on the throne above\nHoly, holy\nRighteous One who shed His blood\nYou proved to us the Father's love\nJesus Christ, be lifted up\n\nWho else is worthy? Who else is worthy?\nThere is no one, only You, Jesus.",
+      "style": {
+        "fontFamily": "Playfair Display",
+        "fontPostScriptName": "PlayfairDisplay-Regular",
+        "fontWeight": 400,
+        "fontSize": 30,
+        "lineHeightPx": 44,
+        "letterSpacing": 0,
+        "paragraphSpacing": 12,
+        "textAlignHorizontal": "CENTER",
+        "textAlignVertical": "CENTER",
+        "fills": [
+          { "type": "SOLID", "color": { "r": 0.18, "g": 0.2, "b": 0.28, "a": 1 } }
+        ]
+      }
+    },
+    {
+      "name": "Footer",
+      "type": "TEXT",
+      "x": 390,
+      "y": 1010,
+      "width": 300,
+      "characters": "Who Else – Gateway Worship & Abbie Bamboa",
+      "style": {
+        "fontFamily": "Poppins",
+        "fontPostScriptName": "Poppins-Regular",
+        "fontWeight": 300,
+        "fontSize": 16,
+        "textAlignHorizontal": "CENTER",
+        "fills": [
+          { "type": "SOLID", "color": { "r": 0.36, "g": 0.36, "b": 0.36, "a": 0.6 } }
+        ]
+      }
+    }
+  ]
+}
